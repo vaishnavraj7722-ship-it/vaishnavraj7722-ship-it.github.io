@@ -90,12 +90,12 @@
   @media (max-width: 700px) { .uses { columns: 1; } }
 
   /* pricing */
-  .plans { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 28px; }
+  .plans { display: grid; grid-template-columns: 1fr; gap: 24px; margin-top: 28px; }
   .plan { background: var(--white); border: 1px solid var(--line); border-radius: 12px; padding: 28px; }
   .plan.featured { border: 2px solid var(--pine); }
   .plan .price { font-family: var(--display); font-size: 2.2rem; font-weight: 700; margin: 10px 0 2px; }
   .plan .per { color: var(--muted); font-size: 15px; margin-bottom: 16px; }
-  .plan ul { padding-left: 20px; margin: 0 0 22px; }
+  .plan ul { padding-left: 20px; margin: 0 0 22px; }0
   .plan li { margin-bottom: 6px; }
   .plan .note { font-size: 14px; color: var(--muted); }
   @media (max-width: 800px) { .plans { grid-template-columns: 1fr; } }
@@ -202,21 +202,10 @@
       <h2 id="pricing-h">Pricing</h2>
       <p>Simple and fixed. You know the full cost before we start.</p>
       <div class="plans">
-        <div class="plan featured">
-          <h3>Founding client</h3>
-          <div class="price">$0 setup</div>
-          <div class="per">then $29 / month · for my first 3 clients</div>
-          <ul>
-            <li>Bot trained on up to 50 pages of your documents</li>
-            <li>Chat button added to your website</li>
-            <li>Hosting and updates included</li>
-            <li>In return: honest feedback and a short review</li>
-          </ul>
-          <a class="btn btn-main" href="#contact">Claim a founding spot</a>
-        </div>
+        
         <div class="plan">
           <h3>Standard</h3>
-          <div class="price">149 setup</div>
+          <div class="price">$149 setup</div>
           <div class="per">then $49 / month</div>
           <ul>
             <li>Bot trained on up to 200 pages of your documents</li>
